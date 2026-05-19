@@ -1,0 +1,148 @@
+{
+    "tool_name": "SOCProbe Local SOC Monitoring Dashboard",
+    "version": "SOCProbe UI v4 - SOC Monitoring Dashboard",
+    "run_time": "2026-05-19 14:45:55.479636",
+    "required_event_ids": [
+        4624,
+        4625,
+        4648,
+        4720,
+        4728,
+        4776
+    ],
+    "score": 85,
+    "risk_tier": "MODERATE",
+    "soc_maturity": "Level 4 - Managed Detection",
+    "controls": [
+        {
+            "control": "Privileged Group Membership",
+            "status": "PASS",
+            "earned": 25,
+            "weight": 25,
+            "data": [
+                "Administrator"
+            ]
+        },
+        {
+            "control": "Stale Account Detection",
+            "status": "PASS",
+            "earned": 20,
+            "weight": 20,
+            "data": []
+        },
+        {
+            "control": "Log Accessibility",
+            "status": "PASS",
+            "earned": 20,
+            "weight": 20,
+            "data": null
+        },
+        {
+            "control": "Disabled Account Hygiene",
+            "status": "PASS",
+            "earned": 10,
+            "weight": 10,
+            "data": []
+        },
+        {
+            "control": "Failed Logon Detection",
+            "status": "PASS",
+            "earned": 10,
+            "weight": 10,
+            "data": 16
+        },
+        {
+            "control": "Event ID Coverage",
+            "status": "PASS",
+            "earned": 10,
+            "weight": 10,
+            "data": []
+        },
+        {
+            "control": "Audit Policy Validation",
+            "status": "PASS",
+            "earned": 5,
+            "weight": 5,
+            "data": []
+        }
+    ],
+    "findings": [
+        {
+            "control": "Brute Force Detection",
+            "severity": "High",
+            "issue": "Potential brute force detected: {'ali': 10}",
+            "remediation": "Investigate affected accounts, review source workstation/IP, and enforce account lockout policy.",
+            "frameworks": [
+                "NIST DE.CM-3",
+                "CIS 8.11",
+                "ISO 27001 A.8.5"
+            ],
+            "mitre_attack": "T1110 - Brute Force"
+        },
+        {
+            "control": "Privileged Group Change Detection",
+            "severity": "High",
+            "issue": "Privileged group change detected. Event ID 4728 count: 4",
+            "remediation": "Review Domain Admins and confirm all privileged group changes were authorized.",
+            "frameworks": [
+                "CIS 5.4",
+                "NIST PR.AC-4",
+                "ISO 27001 A.8.2"
+            ],
+            "mitre_attack": "T1098 - Account Manipulation"
+        }
+    ],
+    "score_history": [
+        {
+            "time": "2026-05-18 11:18:24.066911",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:43:55.749253",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:44:20.934983",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:44:39.626855",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:44:54.893089",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:45:06.042186",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:45:20.966330",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:45:31.066834",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:45:45.720351",
+            "score": 85,
+            "tier": "MODERATE"
+        },
+        {
+            "time": "2026-05-19 14:45:55.478670",
+            "score": 85,
+            "tier": "MODERATE"
+        }
+    ],
+    "ai_style_summary": "SOCProbe assessed the environment at 85/100 with a MODERATE rating. The SOC maturity level is Level 4 - Managed Detection. All baseline weighted controls passed across identity, logging, audit policy, and event visibility. High-severity activity was detected, such as brute-force attempts or privileged group changes. Immediate investigation is recommended. This shows that compliance readiness and security monitoring should be evaluated together."
+}

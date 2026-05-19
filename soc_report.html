@@ -1,0 +1,85 @@
+
+    <html>
+    <head>
+        <title>SOCProbe Executive Report</title>
+        <style>
+            body { font-family: Segoe UI, Arial; background:#f4f6f8; padding:30px; }
+            .card { background:white; padding:20px; margin-bottom:20px; border-radius:12px; box-shadow:0 2px 8px #ccc; }
+            h1 { color:#003366; }
+            .score { font-size:44px; font-weight:bold; color:#003366; }
+            .tier { font-size:26px; font-weight:bold; }
+            table { width:100%; border-collapse:collapse; margin-top:10px; }
+            th { background:#003366; color:white; padding:10px; }
+            td { padding:10px; border:1px solid #ddd; }
+            .pass { background:#d4edda; }
+            .fail { background:#f8d7da; }
+            .metric { display:inline-block; margin-right:25px; font-size:18px; }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <h1>SOCProbe Executive SOC Readiness Report</h1>
+            <p><b>Version:</b> SOCProbe UI v4 - SOC Monitoring Dashboard</p>
+            <p><b>Run Time:</b> 2026-05-19 14:45:55.479636</p>
+            <div class="score">85/100</div>
+            <div class="tier">MODERATE</div>
+            <p><b>SOC Maturity:</b> Level 4 - Managed Detection</p>
+        </div>
+
+        <div class="card">
+            <h2>Executive Summary</h2>
+            <p>SOCProbe assessed the environment at 85/100 with a MODERATE rating. The SOC maturity level is Level 4 - Managed Detection. All baseline weighted controls passed across identity, logging, audit policy, and event visibility. High-severity activity was detected, such as brute-force attempts or privileged group changes. Immediate investigation is recommended. This shows that compliance readiness and security monitoring should be evaluated together.</p>
+        </div>
+
+        <div class="card">
+            <h2>Dashboard Summary</h2>
+            <span class="metric">Passed Controls: 7</span>
+            <span class="metric">Failed Controls: 0</span>
+            <span class="metric">High Findings: 2</span>
+            <span class="metric">Medium Findings: 0</span>
+        </div>
+
+        <div class="card">
+            <h2>Control Results</h2>
+            <table>
+                <tr><th>Control</th><th>Status</th><th>Score</th></tr>
+                <tr class='pass'><td>Privileged Group Membership</td><td>PASS</td><td>25/25</td></tr><tr class='pass'><td>Stale Account Detection</td><td>PASS</td><td>20/20</td></tr><tr class='pass'><td>Log Accessibility</td><td>PASS</td><td>20/20</td></tr><tr class='pass'><td>Disabled Account Hygiene</td><td>PASS</td><td>10/10</td></tr><tr class='pass'><td>Failed Logon Detection</td><td>PASS</td><td>10/10</td></tr><tr class='pass'><td>Event ID Coverage</td><td>PASS</td><td>10/10</td></tr><tr class='pass'><td>Audit Policy Validation</td><td>PASS</td><td>5/5</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>Findings, Remediation, and MITRE Mapping</h2>
+            <table>
+                <tr><th>Control</th><th>Severity</th><th>Issue</th><th>Remediation</th><th>Frameworks</th><th>MITRE ATT&CK</th></tr>
+                
+        <tr>
+            <td>Brute Force Detection</td>
+            <td>High</td>
+            <td>Potential brute force detected: {'ali': 10}</td>
+            <td>Investigate affected accounts, review source workstation/IP, and enforce account lockout policy.</td>
+            <td>NIST DE.CM-3, CIS 8.11, ISO 27001 A.8.5</td>
+            <td>T1110 - Brute Force</td>
+        </tr>
+        
+        <tr>
+            <td>Privileged Group Change Detection</td>
+            <td>High</td>
+            <td>Privileged group change detected. Event ID 4728 count: 4</td>
+            <td>Review Domain Admins and confirm all privileged group changes were authorized.</td>
+            <td>CIS 5.4, NIST PR.AC-4, ISO 27001 A.8.2</td>
+            <td>T1098 - Account Manipulation</td>
+        </tr>
+        
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>Score Trend History</h2>
+            <table>
+                <tr><th>Time</th><th>Score</th><th>Tier</th></tr>
+                <tr><td>2026-05-18 11:18:24.066911</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:43:55.749253</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:44:20.934983</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:44:39.626855</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:44:54.893089</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:45:06.042186</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:45:20.966330</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:45:31.066834</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:45:45.720351</td><td>85</td><td>MODERATE</td></tr><tr><td>2026-05-19 14:45:55.478670</td><td>85</td><td>MODERATE</td></tr>
+            </table>
+        </div>
+    </body>
+    </html>
+    
